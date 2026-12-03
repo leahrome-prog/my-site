@@ -20,7 +20,7 @@ export default function AboutPage() {
         <div>
           <h1 className="text-4xl font-bold text-[#e8c47a]">{profile.displayName}</h1>
           <p className="mt-2 text-lg text-muted">
-            From <span className="font-semibold text-[#7eb6e8]">{profile.hometown}</span>
+            From <span className="font-semibold text-[#e8b89a]">{profile.hometown}</span>
           </p>
           <p className="mt-5 max-w-prose">{profile.bio}</p>
         </div>

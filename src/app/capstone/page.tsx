@@ -54,7 +54,7 @@ export default async function CapstonePage() {
       <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
         Lane 5 · capstone report
       </p>
-      <h1 className="mt-3 text-4xl font-bold text-[#e8c47a]">Bake {chosenCand.label}</h1>
+      <h1 className="mt-3 text-4xl font-bold text-[#e8b89a]">Bake {chosenCand.label}</h1>
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold text-[#e8c47a]">What should I do?</h2>
