@@ -22,7 +22,7 @@ export const profile = {
   email: "leahrome@udel.edu",
 
   /** Where you're from. Shows on your roster card and /about. */
-  hometown: "Newark, Delaware",
+  hometown: "Newark, DE",
 
   /**
    * 2 to 4 fun facts (the grader checks the count!). Real ones: they're
@@ -30,7 +30,7 @@ export const profile = {
    */
   funFacts: [
     "I snowboard and run the UD ski and snowboard club.",
-    "My PR for a 5k is 21:02",
+    "I've traveled to 8 countries in the last 2 years. I'm looking to travel to more this year!",
   ],
 
   /** One decision you're proud of, in a sentence. */
@@ -58,7 +58,7 @@ export const profile = {
    * A short bio for your home page: two or three sentences, written like
    * a person, not a resume. What are you studying? What do you care about?
    */
-  bio: "I'm a business analytics student at UD learning to make decisions at any scale.",
+  bio: "A University of Delaware Business Student Who's not like the Rest.",
 
   /**
    * Your GitHub repo URL. The course platform reads this from /api/health to

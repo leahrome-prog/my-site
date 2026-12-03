@@ -54,17 +54,18 @@ export default async function CapstonePage() {
       <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
         Lane 5 · capstone report
       </p>
-      <h1 className="mt-3 text-4xl font-bold">Bake {chosenCand.label}</h1>
+      <h1 className="mt-3 text-4xl font-bold text-[#e8c47a]">Bake {chosenCand.label}</h1>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">What should I do?</h2>
+        <h2 className="text-2xl font-bold text-[#e8c47a]">What should I do?</h2>
         <p
           data-capstone="recommendation"
           className="mt-3 max-w-prose text-lg text-ink"
         >
-          Bake {chosenCand.label}. A typical week brings about {typicalResult} {unit}, and the week
-          falls short of {dollars(limit)} only about {chanceShortIn100} in 100 times — within the{" "}
-          {allowShort} in 100 you can accept.
+          I’d suggest baking {chosenCand.label}. 
+An average week brings about ${typicalResult} {unit}, 
+and we only fall SLIGHTLY short of {dollars(limit)} only like {chanceShortIn100} out of 100 times out of the {" "} {allowShort} in 100 acceptable.
+
         </p>
         <dl className="mt-4 grid max-w-md grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm text-muted">
           <dt>Option id</dt>
@@ -90,12 +91,11 @@ export default async function CapstonePage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">Why not the other option?</h2>
+        <h2 className="text-2xl font-bold text-[#e8c47a]">Why not the other option?</h2>
         <p className="mt-3 max-w-prose text-ink">
-          {otherCand.label} usually does a bit better — about {otherTypical} {unit} in a typical week
-          instead of {typicalResult} — but it falls short of {dollars(limit)} about {otherShortIn100}{" "}
-          in 100 weeks, more often than the {allowShort} in 100 you allow. You give up that small
-          typical edge and avoid the weeks that land left of the limit line on the chart.
+          {otherCand.label} does slightly bettter on average. Around {otherTypical} {unit} in an average week
+          instead of {typicalResult}; however, it falls short of {dollars(limit)} about {otherShortIn100}{" "}
+          in 100 weeks, more often than the {allowShort} in 100. By doing less, we avoid going on the left side of the limit line.
         </p>
         {results ? (
           <OutcomeChart
@@ -108,31 +108,28 @@ export default async function CapstonePage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">How sure can I be?</h2>
+        <h2 className="text-2xl font-bold text-[#e8c47a]">How sure can I be?</h2>
         <p data-capstone="uncertainty" className="mt-3 max-w-prose text-ink">
-          For {chosenCand.label}, nine weeks in ten land between {dollars(chosen.low)} and{" "}
-          {dollars(chosen.high)} {unit}. For {otherCand.label}, nine weeks in ten land between{" "}
+          For {chosenCand.label}, 9/10 land between {dollars(chosen.low)} and{" "}
+          {dollars(chosen.high)} {unit}. For {otherCand.label}, 9/10 land between{" "}
           {dollars(other.low)} and {dollars(other.high)} {unit}. In the same week, {chosenCand.label}{" "}
-          comes out ahead of {otherCand.label} about {beatsIn100} in 100 times. The average daily
-          demand rests on only {basedOn} past days; another month of days at the bakery would narrow
-          that average and tighten both ranges.
+          comes out better of {otherCand.label} about {beatsIn100} in 100 times. The daily average demand
+          is only {basedOn} past days; adding another extra month of days would restrict the average and narrow the range.
         </p>
         <p className="mt-3 max-w-prose text-ink">
-          The recommendation would change if your floor were well below {dollars(limit)}, so the
-          higher bake cleared your shortfall rule, or if many more days showed demand was steadier
-          than these {basedOn} days make it look.
+          I'd change the reccomendation IF your floor was WAAYY below {dollars(limit)}, or if a longer historical record showed that the demand is typically steadier than the {basedOn} days we tracked made it look.
         </p>
       </section>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">Where do these numbers come from?</h2>
+        <h2 className="text-2xl font-bold text-[#e8c47a]">Where do these numbers come from?</h2>
         <p className="mt-3 max-w-prose text-ink">
-          Each green dot is one past day of loaves customers wanted.
+          Each point shows customer demand for 1 past day.
         </p>
         <HistoryChart history={probe.history} />
         <p className="mt-6 max-w-prose text-ink">
-          Each simulated week draws the average once, then a day&apos;s demand seven times, then works
-          out both bake plans from those same customers.
+          Each week we simulate takes the average once, then a day&apos;s demand 7 times, and then it works
+          out both of the baking plans from those same exact customers.
         </p>
         <RecipeDag probe={probe} />
       </section>
