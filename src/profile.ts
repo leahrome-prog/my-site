@@ -52,13 +52,13 @@ export const profile = {
   rosterVisibility: "class" as "class",
 
   /** A one-line tagline for your home page. Make it yours. */
-  tagline: "Another day, another slay",
+  tagline: "Another Day, Another Slay",
 
   /**
    * A short bio for your home page: two or three sentences, written like
    * a person, not a resume. What are you studying? What do you care about?
    */
-  bio: "A University of Delaware Business Student Who's not like the Rest.",
+  bio: "A University of Delaware Business Student who's flying full speed into analytics.",
 
   /**
    * Your GitHub repo URL. The course platform reads this from /api/health to
