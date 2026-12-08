@@ -36,3 +36,39 @@ h3 {
   letter-spacing: -0.015em;
   text-wrap: balance;
 }
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise-in {
+  animation: rise-in 0.7s ease-out both;
+}
+
+.rise-in-delay-1 {
+  animation-delay: 0.12s;
+}
+
+.rise-in-delay-2 {
+  animation-delay: 0.24s;
+}
+
+.rise-in-delay-3 {
+  animation-delay: 0.36s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise-in,
+  .rise-in-delay-1,
+  .rise-in-delay-2,
+  .rise-in-delay-3 {
+    animation: none;
+  }
+}
